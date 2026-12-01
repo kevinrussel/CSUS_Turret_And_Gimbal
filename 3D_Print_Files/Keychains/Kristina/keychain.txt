@@ -1,5 +1,1 @@
-Make a 3D printed Keychain when you have a chance
-
-This file is also here so the folders will exist. Once you have created a keychain, you can go and drop that file in here and then delete this file.
-
-Thanks :)
+The 3D printing file for the keychain has been made, and so has the editable version of it. Made with Autodesk Fusion.
