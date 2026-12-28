@@ -1,0 +1,11 @@
+
+build/
+*.exe
+*.o
+*.obj
+
+/logs/
+
+.vscode/
+.vs/
+.DS_Store
